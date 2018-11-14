@@ -11,5 +11,7 @@ See the sample bridging file in the sample project:
 [https://github.com/aiqtech/aiqkit-swift-demo/blob/master/aqi-swift-demo-swift-Bridging-Header.h](https://github.com/aiqtech/aiqkit-swift-demo/blob/master/aqi-swift-demo-swift-Bridging-Header.h)
 
 You can refer to the sample swift code in this sample project:
+
 [AppDelegate.swift](https://github.com/aiqtech/aiqkit-swift-demo/blob/master/aiq-swift-demo/AppDelegate.swift)
+
 [ViewController.swift](https://github.com/aiqtech/aiqkit-swift-demo/blob/master/aiq-swift-demo/ViewController.swift)
