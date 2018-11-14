@@ -7,6 +7,9 @@ Run `pod install`
 
 Once you have successfully install AIQKit, you will need to create a swift bridging header and add it to your project.
 
+##Tips
+[How to manually add ObjectiveC bridging file](https://bencoding.com/2015/04/15/adding-a-swift-bridge-header-manually/)
+
 See the sample bridging file in the sample project: 
 [https://github.com/aiqtech/aiqkit-swift-demo/blob/master/aqi-swift-demo-swift-Bridging-Header.h](https://github.com/aiqtech/aiqkit-swift-demo/blob/master/aqi-swift-demo-swift-Bridging-Header.h)
 
